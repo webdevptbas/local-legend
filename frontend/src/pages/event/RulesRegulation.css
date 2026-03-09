@@ -1,0 +1,102 @@
+/* Container for the background header section */
+.rules-regulation-landing-bg {
+    display: flex; /* Use flex to easily center content */
+    align-content: center;
+    align-items: center; /* Align content to the bottom */
+    justify-content: center; /* Center content horizontally */
+    height: 300px;
+    background-image: url('../../assets/bg-about-us-new.jpg'); /* Path to your image */
+    background-size: cover;
+    background-position: top; /* Center the background image */
+    background-repeat: no-repeat;
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+    padding-bottom: 20px; /* Add padding to space the content from the bottom */
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.7); /* Shadow to enhance text visibility */
+}
+
+/* Rules section container */
+.rules {
+    text-align: left;
+    margin-top: 50px;
+    padding: 0 50px; /* Add some padding for better mobile viewing */
+}
+
+.regulation, .racepack-collection {
+    text-align: left;
+    margin-top: 10px;
+    padding: 0 50px; /* Add some padding for better mobile viewing */
+}
+
+/* Section titles styling */
+.rules-section-title {
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    color: #252525;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.rules-section-title:hover {
+    background-color: #e8e8e8;
+}
+
+/* Description/content styling for dropdowns */
+.rules-description {
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #fafafa;
+    border-left: 4px solid #0050b1;
+    border-radius: 5px;
+    color: #555;
+    line-height: 1.6;
+    font-size: 14px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for ordered and unordered lists within the dropdown */
+.rules-description ol,
+.rules-description ul {
+    margin: 0 0 10px 20px; /* Add margin for spacing */
+    padding: 0; /* Remove default padding */
+    list-style-position: inside; /* Keep bullet points inside */
+}
+
+.rules-description li {
+    margin-bottom: 10px; /* Space between list items */
+    line-height: 1.5; /* Improve readability */
+}
+
+
+/* Mobile styling adjustments */
+@media(max-width: 480px) {
+    .rules-regulation-landing-bg {
+        height: 200px;
+        font-size: 1.8rem;
+        padding-bottom: 10px;
+    }
+
+    .rules {
+        margin-top: 20px;
+        padding: 0px 10px;
+    }
+
+    .regulation, .racepack-collection {
+        margin-top: 10px;
+        padding: 0 10px; /* Add some padding for better mobile viewing */
+    }
+
+    .description {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+}

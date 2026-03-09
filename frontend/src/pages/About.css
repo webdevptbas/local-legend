@@ -1,0 +1,157 @@
+.about-us-landing-bg{
+    height: 500px;
+    align-items: end;
+    justify-content: center;
+    /* background-image: url('../assets/bg-about-us-new.jpg'); Path to your image */
+    background-image: url('../assets/ABOUT\ US\ PAGE\ 1.png'); /* Path to your image */
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.about-us {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    font-size: larger;
+    padding: 24px 240px;
+}
+
+.our-history {
+    text-align: center;
+    background-color: #0050b1;
+    color: white;
+    padding: 50px 50px;
+    display: flex;
+    /* grid-template-columns: repeat(2, 1fr); */
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.image-break {
+    color: white;
+    height: 250px;
+    width: 500px;
+    /* padding: 100px; */
+    background-image: url('../assets/ABOUT\ US\ PAGE\ 2.png'); /* Path to your image */
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+    border-radius: 8px; /* Optional: rounded corners */
+}
+
+.image-padding {
+    padding: 10px;
+    border: 3px dashed white; /* Dashed border */
+    border-radius: 12px; /* Optional: rounded corners */
+    justify-content: center;
+    align-items: center;
+}
+
+.text-container {
+    max-width: 400px;
+    flex: 1;
+}
+
+.history-description {
+    padding: 24px;
+    font-size: larger;
+}
+
+.our-gallery {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* simple tiled gallery layout */
+/* .photo-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    padding: 0px 50px;
+    margin-top: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+} */
+
+.photo-container {
+    padding: 0px 50px;
+    margin-top: 50px;
+    column-count: 4; /* Number of columns you want */
+    column-gap: 10px; /* Gap between columns */
+  }
+  
+  .gallery-item {
+    break-inside: avoid; /* Prevent images from breaking inside columns */
+    margin-bottom: 10px;
+  }
+  
+  .gallery-item img {
+    width: 100%; /* Make images fit the container */
+    height: auto; /* Maintain aspect ratio */
+    display: block;
+  }
+  
+
+@media(max-width: 480px){
+    .about-us-landing-bg{
+        height: 200px;
+    }
+
+    .about-us {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .our-history {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .image-break {
+        color: white;
+        height: 150px;
+        width: 300px;
+        border-radius: 8px; /* Optional: rounded corners */
+    }
+    
+    .image-padding {
+        padding: 10px;
+        border: 3px dashed white; /* Dashed border */
+        border-radius: 12px; /* Optional: rounded corners */
+    }
+
+    .text-container {
+        margin-top: 30px;
+        max-width: 600px;
+        flex: 1;
+    }
+
+    .about-description {
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    .photo-container {
+        padding: 0px 20px;
+        margin-top: 20px;
+        column-count: 2; /* Number of columns you want */
+      }
+
+      .history-description {
+        font-size: 14px;
+        padding: 0px;
+      }
+}

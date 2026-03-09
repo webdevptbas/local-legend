@@ -1,0 +1,89 @@
+.event-location {
+    text-align: justify;
+    background-color: #0050b1;
+    color: white;
+    padding: 50px 50px;
+    display: flex;
+    /* grid-template-columns: repeat(2, 1fr); */
+    justify-content: space-around;
+    align-items: center;
+}
+
+.event-text-container {
+    max-width: 400px;
+    flex: 1;
+}
+
+.travel-location {
+    font-size: 20px;
+    margin-top: 40px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.travel-info-description {
+    font-size: larger;
+}
+
+.map-style {
+    width: 400px;
+    height: 300px;
+}
+
+.travel-hotel-location {
+    text-align: center;
+    color: #252525;
+    padding: 50px 50px;
+    display: flex;
+    flex-direction: column;
+    /* grid-template-columns: repeat(2, 1fr); */
+    justify-content: space-around;
+}
+
+.travel-info {
+    font-size: 20px;
+}
+
+.hotel-text-container {
+    margin-top: 50px;
+    font-style: italic;
+    color: red;
+}
+
+@media(max-width: 480px){
+    .event-location {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .event-text-container {
+        margin-bottom: 20px;
+    }
+
+    .travel-location {
+        font-size: 18px;
+    }
+
+    .travel-info-description {
+        font-size: 14px;
+    }
+
+    .travel-hotel-location {
+        padding: 20px;
+    }
+
+    .map-style {
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        height: 300px;
+    }
+
+    .travel-info {
+        font-size: 16px;
+    }
+
+    .hotel-text-container {
+        margin-top: 20px;
+    }
+}

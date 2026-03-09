@@ -1,0 +1,277 @@
+.main-event-landing-bg{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    background-image: url('../../assets/MAIN\ EVENT\ PAGE\ 1.png'); /* Path to your image */
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.btn-register {
+    font-size: xx-large;
+    font-weight: bold;
+    font-style: italic;
+    padding: 10px 70px;
+    background-color: white;
+    color: #0050b1;
+    margin-bottom: 100px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.btn-register:hover {
+    background-color: #0050b1;
+    color: white;
+    transform: translateY(-10px);
+}
+
+.race-category {
+    padding: 20px 50px;
+    background-color: #e1e0e0;
+    color: #252525;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.map-route {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-route img {
+    width: 450px;
+    height: auto;
+}
+
+.start-finish {
+    margin-top: 50px;
+    font-size: larger;
+}
+
+.place {
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.distance-elevation {
+    font-size: xx-large;
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+}
+
+.elevation {
+    margin-left: 40px;
+}
+
+.value {
+    color: #0050b1;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.race-price {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 50px 50px;
+}
+
+.short-container, .long-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.short-route {
+    background-image: url('../../assets/short-jersey.png');
+    height: 450px;
+    width: 450px;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    transition: width 0.4s ease-in-out, height 0.4s ease-in-out;
+}
+
+.long-route {
+    background-image: url('../../assets/long-jersey.png');
+    height: 450px;
+    width: 450px;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    transition: width 0.4s ease-in-out, height 0.4s ease-in-out;
+}
+
+.long-route:hover, .short-route:hover {
+    /* box-shadow: 40px 40px 60px #9e9e9e; */
+    height: 550px;
+    width: 550px;
+}
+
+.jersey-text {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: inherit;
+}
+
+.race-pack {
+    padding: 0px 50px;
+    margin: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pack-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 50px;
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+/* this is for race pack style */
+.race-pack-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.race-pack-card img {
+    height: 80px;
+    width: auto;
+}
+
+.title-race-pack {
+    padding: 15px;
+    margin: 30px 0;
+    border-top: 4px solid #0050b1;
+    border-bottom: 4px solid #0050b1;
+    color: #0050b1;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+}
+
+.age-category {
+    padding: 0px 50px;
+    margin: 0px 0px 20px 0px;
+}
+
+/* this is the style for the table component */
+
+.table-title {
+    font-size: 18px;
+    margin: 20px 0px;
+    font-style: italic;
+}
+
+@media (max-width: 480px){
+    .main-event-landing-bg{
+        height: 70vh;
+    }
+
+    .btn-register {
+        font-size: 14px;
+        font-weight: bold;
+        font-style: italic;
+        padding: 10px 10px;
+        background-color: white;
+        color: #0050b1;
+        margin-bottom: 40px;
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .start-finish {
+        margin-top: 20px;
+    }
+
+    .place {
+        font-size: 18px;
+    }
+
+    .distance-elevation {
+        margin-top: 20px;
+        font-size: 24px;
+    }
+
+    .content-container, .race-price {
+        flex-direction: column;
+    }
+
+    .race-category {
+        padding: 20px 20px;
+    }
+
+    .map-route {
+        padding: 20px 0px;
+        border: none;
+    }
+
+    .map-route img {
+        width: 200px;
+    }
+
+    .content-container {
+        margin-bottom: 10px;
+    }
+
+    .race-price {
+        padding: 20px 0px;
+    }
+
+    .short-route, .long-route {
+        width: 300px;
+        height: 300px;
+        margin: 10px 0px;
+    }
+
+    .race-pack {
+        padding: 0px 20px;
+    }
+
+    .pack-container {
+        margin: 20px 0px;
+        display: grid;
+        grid-template-columns: repeat(2, 0.5fr);
+        gap: 20px;
+        width: 100%;
+        justify-content: center;
+        align-content: center;
+        align-items: center;
+    }
+
+    /* .pack-container {
+        display: flex;
+        overflow-x: scroll;
+        margin: 20px 0px;
+    } */
+
+    .race-pack-card img {
+        height: 50px;
+        width: auto;
+    }
+
+    .age-category {
+        padding: 0px 20px;
+    }
+}

@@ -1,0 +1,15 @@
+.login-form {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin: 20px 50px;
+}
+
+@media(max-width: 480px){
+    .login-form{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin: 20px;
+    }
+}

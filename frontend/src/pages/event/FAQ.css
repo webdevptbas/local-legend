@@ -1,0 +1,71 @@
+.faq-layout {
+    /* padding: 20px; */
+  }
+  
+  .faq-landing-bg {
+    display: flex; /* Use flex to easily center content */
+    align-content: center;
+    align-items: center; /* Align content to the bottom */
+    justify-content: center; /* Center content horizontally */
+    height: 300px;
+    background-image: url('../../assets/bg-about-us-new.jpg'); /* Path to your image */
+    background-size: cover;
+    background-position: top; /* Center the background image */
+    background-repeat: no-repeat;
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+    padding-bottom: 20px; /* Add padding to space the content from the bottom */
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.7); /* Shadow to enhance text visibility */
+  }
+  
+  .faq-content {
+    margin: 50px 0px;
+    padding: 0px 50px;
+    font-size: 14px;
+  }
+  
+  .faq-question {
+    padding: 10px 0;
+    border-bottom: 1px dotted #ccc;
+    /* cursor: pointer; */
+  }
+  
+  .faq-section-title {
+    font-size: 16px;
+    padding: 10px;
+    cursor: pointer;
+  }
+  
+  .faq-description {
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #fafafa;
+    border-left: 4px solid #0050b1;
+    border-radius: 5px;
+    color: #252525;
+    line-height: 1.6;
+    font-size: 14px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .faq-description.hidden {
+    display: none; /* This will be applied conditionally */
+  }
+
+  @media(max-width: 480px){
+    .faq-landing-bg {
+        height: 200px;
+    }
+    
+    .faq-content {
+        margin: 20px 0px;
+        padding: 0px 10px;
+    }
+
+    .faq-description {
+        padding: 15px;
+        margin: 5px 20px;
+    }
+  }
+  
